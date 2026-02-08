@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-off-white text-charcoal font-sans antialiased;
+  }
+}
+
+/* Focus rings use accent color */
+*:focus-visible {
+  @apply outline-2 outline-offset-2 outline-accent;
+}
+
+/* Industrial section divider line */
+@layer components {
+  .section-line {
+    @apply h-px w-12 bg-accent;
+  }
+}
